@@ -1,6 +1,26 @@
-Condensed Entries are based of the Bedrock Equivalent and can be registered within `CondensedEntryRegistry`.
 
-After going thru one of the given registry methods, you will get a builder back which can allow you to change certain things like:
+## Setting Up Condensed Entries Registry Entry point
+ 
+For **all loaders** you will need a class that implements `CondensedCreativeInitializer`
+
+Fabric and Quilt: 
+- Add the following to your fabric.mod.json `entrypoints`:
+```
+    ...
+    "condensed_creative": [
+      "Your.Path.To.Entrypoint"
+    ],
+    ...
+```
+
+Forge: 
+- Annotated the Class with the `@InitializeCondensedEntries` found within the `CondensedCreativeInitializer` interface
+
+**Note: You must Register the Condensed Entries within the `onInitializeCondensedEntries(boolean refreshed)`.**
+
+## Registering Entries
+
+You can start Registering Entries using the `CondensedEntryRegistry` which will give you a builder back allowing you to change certain things like:
 
 - `compareItemNotStack()`
   - Toggles the comparison mode to be item :: item rather than the stacks themselves
