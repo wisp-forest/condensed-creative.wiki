@@ -71,9 +71,9 @@ CondensedEntryRegistry.of(
     ).addItemGroup(ItemGroup.BUILDING_BLOCKS);
 ```
 
-## Datapack Method
+## Resource Pack Method
 
-Another method for registering Condensed Entries is through the Datapack system within Minecraft. All files must be put into your mods assets folder: `assets/{your modid}/condensed_entries`.
+Another method for registering Condensed Entries is through the Resource Pack system within Minecraft. All files must be put into your mods assets folder: `assets/{your modid}/condensed_entries`.
 
 Following the example below, the idea is to nest entries within a given ItemGroups JsonObject:
 
@@ -102,7 +102,7 @@ Following the example below, the idea is to nest entries within a given ItemGrou
   }
 }
 ```
-#### Datapack Information
+#### Json Format Information
 1. The ItemGroups given Identifier
 2. The Condensed Entries Identifier with the given modid followed by the Entries Name
 3. Starting Item in which this Entry should be placed
