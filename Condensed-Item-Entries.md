@@ -30,8 +30,8 @@ You can start Registering Entries using the `CondensedEntryRegistry` which will 
 | Attribute | <div style="width:7.9rem">Java Method</div> | <div style="width:7.2rem">JSON Method</div> | Value Type |
 | ------ | :------: | :------: | :------: |
 | **Item Comparison**: Enables comparison of the items within the ItemStacks rather than the stacks themselves | `useItemComparison()` | `"item_comparison":...` | Boolean |
-| **Title**: Modifies the tooltip title with the provided Text<sub>[[1]](https://minecraft.fandom.com/wiki/Raw_JSON_text_format)</sub> (Will default to using the given Identifier)  | `setTitle()` | `"title:..."` | Text |
-| **Description**: Modifies the entries' tooltip by adding the given Text<sub>[[1]](https://minecraft.fandom.com/wiki/Raw_JSON_text_format)</sub> as a description | `setDescription()` | `"description:..."` | Text |
+| **Title**: Modifies the tooltip title with the provided Text<sub>[[1]](https://minecraft.wiki/w/Raw_JSON_text_format)</sub> (Will default to using the given Identifier)  | `setTitle()` | `"title:..."` | Text |
+| **Description**: Modifies the entries' tooltip by adding the given Text<sub>[[1]](https://minecraft.wiki/w/Raw_JSON_text_format)</sub> as a description | `setDescription()` | `"description:..."` | Text |
 | **Entry Order**: Allows changing between sorting from Default or Itemgroup (Explained Below) | `setEntryOrder()` | `"entry_order":...` | Entry Order |
 | **Strict Filtering**: Attempts to filter out any Entries not found within the Entries Item Group | `toggleStrictFiltering()` | `"strict_filter":...` | Boolean |
 | **Entry Sorting**: Allows for custom sorting of children as ItemStacks within code | `setEntrySorting()` | NONE | Consumer |
@@ -40,7 +40,7 @@ You can start Registering Entries using the `CondensedEntryRegistry` which will 
 - Default Order: Such is based off of whatever method was used to generate the Condensed Entry either by the collections initial order or the Registry Order when using a Tag.
 - ItemGroup Order: Such is based off order of the given Items that were found within the specified ItemGroup. So depending on how the Items are added to the group will be the order within the Condensed Entry.
 
-<sub>[1]: Such is Parsed based on Minecraft's Internal [Text Serialization](https://minecraft.fandom.com/wiki/Raw_JSON_text_format)</sub>
+<sub>[1]: Such is Parsed based on Minecraft's Internal [Text Serialization](https://minecraft.wiki/w/Raw_JSON_text_format)</sub>
 
 ***
 
