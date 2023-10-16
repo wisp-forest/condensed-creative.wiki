@@ -2,7 +2,7 @@
 
 For **all loaders** you will need a class that implements `CondensedCreativeInitializer`
 
-### Fabric / Quilt
+###Fabric / Quilt
 Add the following to your fabric.mod.json `entrypoints`:
 ```JSON5
 //...
