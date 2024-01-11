@@ -107,7 +107,7 @@ Following the example below, the idea is to nest entries within a given ItemGrou
 2. The Condensed Entries Identifier with the given modid followed by the Entries Name
 3. Starting Item in which this Entry should be placed
 4. The Title and Description will be parsed based on Minecraft's Internal [Text Deserialization](https://minecraft.wiki/w/Raw_JSON_text_format)
-5. Owo Compat: If such ItemGroup is an owoItemGroup, you can define Tab Indices as Strings
+5. Tabbed ItemGroups: If such ItemGroup is an a Tabbed variant mad by another mod, you have the ability to target specific tabs if the respected variant has a handler
 6. 🏷️ 3.0.0 : Shard entries allow you to template your entries if you add blocks to multiple ItemGroups or Tabs. You can use the Identifier of the Shard Entry and then edit that given instance within its JSON Object.
 
 _**Note: You can use Identifiers from either Forge or Fabric for Vanilla ItemGroups as there is an internal intercompatibility layer that handles translation to the correct platform**_
